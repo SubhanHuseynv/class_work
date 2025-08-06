@@ -1,0 +1,14 @@
+C:\Users\subhanshh\Desktop\New folder (2)\class_work\class_work\bin\Debug\net8.0\class_work.exe
+C:\Users\subhanshh\Desktop\New folder (2)\class_work\class_work\bin\Debug\net8.0\class_work.deps.json
+C:\Users\subhanshh\Desktop\New folder (2)\class_work\class_work\bin\Debug\net8.0\class_work.runtimeconfig.json
+C:\Users\subhanshh\Desktop\New folder (2)\class_work\class_work\bin\Debug\net8.0\class_work.dll
+C:\Users\subhanshh\Desktop\New folder (2)\class_work\class_work\bin\Debug\net8.0\class_work.pdb
+C:\Users\subhanshh\Desktop\New folder (2)\class_work\class_work\obj\Debug\net8.0\class_work.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\subhanshh\Desktop\New folder (2)\class_work\class_work\obj\Debug\net8.0\class_work.AssemblyInfoInputs.cache
+C:\Users\subhanshh\Desktop\New folder (2)\class_work\class_work\obj\Debug\net8.0\class_work.AssemblyInfo.cs
+C:\Users\subhanshh\Desktop\New folder (2)\class_work\class_work\obj\Debug\net8.0\class_work.csproj.CoreCompileInputs.cache
+C:\Users\subhanshh\Desktop\New folder (2)\class_work\class_work\obj\Debug\net8.0\class_work.dll
+C:\Users\subhanshh\Desktop\New folder (2)\class_work\class_work\obj\Debug\net8.0\refint\class_work.dll
+C:\Users\subhanshh\Desktop\New folder (2)\class_work\class_work\obj\Debug\net8.0\class_work.pdb
+C:\Users\subhanshh\Desktop\New folder (2)\class_work\class_work\obj\Debug\net8.0\class_work.genruntimeconfig.cache
+C:\Users\subhanshh\Desktop\New folder (2)\class_work\class_work\obj\Debug\net8.0\ref\class_work.dll
